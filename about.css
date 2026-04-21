@@ -1,0 +1,260 @@
+.logo{text-align: center;
+    display: inline-block;
+vertical-align: middle;}
+
+.logo img{ width: 66.78px;
+height: 79.34px;}
+
+.links{display: inline-block;
+margin-left: 50px;
+margin-right: 50px;
+letter-spacing: 3px;
+}
+
+
+.cabeca{
+    text-align: center;
+    padding: 10px; 
+position: fixed;
+z-index: 10;
+background-color: white; top: 0;
+width: 100%;
+}
+
+.imageminicial{ text-align: center;
+margin-top: 30px;}
+
+section{background-image: url(imagminicial.png);
+background-position: center;
+background-repeat:no-repeat;
+height: 78vh;
+background-position: center top ;
+position: relative;
+}
+
+a:hover{color: #ad9966;}
+a{color: black;
+text-decoration: none;
+
+font-family: "Roboto", sans-serif;}
+
+
+.direita{
+    background-image: url(book-table-bg.png);
+    width: 92px;
+    height: 180px;
+    position: fixed;
+    right: 0;
+    top: 40%;
+
+}
+
+.direita div{
+    position: absolute;
+    top: 45%;
+    transform: rotate(-90deg);
+    right: -20px;
+    font-family: "Roboto", sans-serif;
+    transition: 0.3s;
+    font-size: 13px;
+}
+
+
+
+.esquerda{
+    background-image: url(view-menu-bg.png);
+    width: 92px;
+    height: 180px;
+    position: fixed;
+    left: 0;
+    top: 40%;
+    font-size: 13px;
+    font-size: 14px;
+    font-family: "Roboto", sans-serif;
+    }
+
+.esquerda div{
+    position: absolute;
+    top: 45%;
+    transform: rotate(90deg);
+    left: -20px;
+   font-family: "Roboto", sans-serif;
+}
+
+#direita2{color: white;}
+
+
+.roof{
+ position: absolute;
+ top: 50%;
+ left: 50%;
+ transform: translate(-50%, -50%);
+ color: white;
+ font-family: "Playfair Display", serif;
+font-size: 36px;}
+
+#roboto{
+font-family: "Roboto", sans-serif;
+font-size: 18px;
+text-align: center;
+}
+
+#about{
+position: absolute;
+margin-left: 350px;
+margin-top: 100px;
+}
+
+#about img{
+height: 649px;
+width: 500px;
+
+}
+
+.aboutr{
+     width: 700px;
+     position: absolute;
+     top: 800px;
+     right: 5px;
+     padding-top: 60px;
+     text-align: center;
+     font-family: "Playfair Display", serif;
+     font-size: 48px;
+     text-align: left;
+    }
+
+    .textoabout {
+        font-size: 16px;
+        color: #777777;
+        font-family: "Roboto", sans-serif;
+    }
+
+    .banner {
+    
+    background-image: url('callaction-bg.jpg'); 
+    background-size: cover;
+    background-position: center;
+    height: 370px;
+    width: 1100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    margin-top: 900px;
+    margin-left: 450px;
+}
+
+.quadro-central {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 40px 60px;
+    text-align: center;
+    max-width: 500px;
+}
+
+.quadro-central h3 {
+    margin: 0;
+    font-style: italic;
+    font-size: 24px;
+}
+
+.quadro-central hr {
+    width: 50px;
+    border: 0;
+    border-top: 1px solid #000;
+    margin: 15px auto;
+}
+
+.quadro-central p {
+    margin: 0;
+    font-size: 16px;
+    color: #333;
+}
+
+#chef2{
+        display: block;
+        position: absolute;
+        margin-top: 1400px;
+        margin-left: 1000px;
+       }
+
+    .chefq2{
+     width: 700px;
+     position: absolute;
+     top: 2200px;
+     right: 880px;
+     padding-top: 60px;
+     text-align: center;
+     font-family: "Playfair Display", serif;
+     font-size: 48px;
+     text-align: left;
+    }
+
+    .textochef2 {
+        font-size: 16px;
+        color: #777777;
+        font-family: "Roboto", sans-serif;
+    }
+
+    .footer1 {
+    
+    position: absolute;
+    margin-top: 600px;
+    height: 250px;
+  width: 200%;
+  background-color: #020a24;
+  color: #ccc;
+  padding: 80px 60px;
+}
+
+.container6 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.col1 {
+    font-family: "Roboto", sans-serif;
+  width: 180px;
+  margin-bottom: 20px;
+}
+
+.col1 h3 {
+  color: #fff;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.col1 ul {
+  list-style: none;
+  padding: 0;
+}
+
+.col1 ul li {
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.newsletter1 input {
+  padding: 8px;
+  border: none;
+  width: 70%;
+}
+
+.col p{
+  font-size: 13px;
+}
+.newsletter1 button {
+  padding: 8px 12px;
+  background-color: #c9a34e;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.bottom1 {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 12px;
+  border-top: 1px solid #333;
+  padding-top: 15px;
+}

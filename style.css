@@ -1,0 +1,518 @@
+.logo{text-align: center;
+    display: inline-block;
+vertical-align: middle;}
+
+.logo img{ width: 66.78px;
+height: 79.34px;}
+
+.links{display: inline-block;
+margin-left: 50px;
+margin-right: 50px;
+letter-spacing: 3px;
+}
+
+
+.cabeca{
+    text-align: center;
+    padding: 10px; 
+position: fixed;
+z-index: 10;
+background-color: white; top: 0;
+width: 100%;
+}
+
+.imageminicial{ text-align: center;
+margin-top: 30px;}
+
+section{background-image: url(imagminicial.png);
+background-position: center;
+background-repeat:no-repeat;
+height: 78vh;
+background-position: center top ;
+position: relative;
+}
+
+a:hover{color: #ad9966;}
+a{color: black;
+text-decoration: none;
+
+font-family: "Roboto", sans-serif;}
+
+
+.direita{
+    background-image: url(book-table-bg.png);
+    width: 92px;
+    height: 180px;
+    position: fixed;
+    right: 0;
+    top: 40%;
+
+}
+
+.direita div{
+    position: absolute;
+    top: 45%;
+    transform: rotate(-90deg);
+    right: -20px;
+    font-family: "Roboto", sans-serif;
+    transition: 0.3s;
+    font-size: 13px;
+}
+
+
+
+.esquerda{
+    background-image: url(view-menu-bg.png);
+    width: 92px;
+    height: 180px;
+    position: fixed;
+    left: 0;
+    top: 40%;
+    font-size: 13px;
+    font-size: 14px;
+    font-family: "Roboto", sans-serif;
+    }
+
+.esquerda div{
+    position: absolute;
+    top: 45%;
+    transform: rotate(90deg);
+    left: -20px;
+   font-family: "Roboto", sans-serif;
+}
+
+#direita2{color: white;}
+
+
+.roof{
+ position: absolute;
+ top: 50%;
+ left: 50%;
+ transform: translate(-50%, -50%);
+ color: white;
+ font-family: "Playfair Display", serif;
+font-size: 36px;}
+
+#roboto{
+font-family: "Roboto", sans-serif;
+font-size: 18px;
+text-align: center;
+}
+
+.menulist{ 
+padding: 120px 0px;
+  text-align: center;
+  background: #faf5f0;
+  display: block;
+  height: 1175.5px;
+  width: 530px; 
+  color: #777777;
+  padding: 60px 0;
+ margin-top: 30px;
+ position: relative;
+ left: 911px;
+}
+
+.menup h3{
+    font-size: 21px;
+    position: relative;
+    padding-bottom: 20px;
+    font-style: italic;
+    text-transform: uppercase;
+    margin-bottom: 50px;
+    color : #000000;
+    max-width: 991px;
+    margin-bottom: 10px;}  
+    
+    .menuitem li{
+   color: black;
+    }
+
+    .daily{
+     width: 700px;
+     position: absolute;
+     top: 1080px;
+     right: 840px;
+     padding-top: 60px;
+     text-align: center;
+     
+     font-size: 48px;
+     text-align: left;
+     font-family: "Playfair Display", serif;
+    }
+
+    .textodaily {
+        font-size: 16px;
+        color: #777777;
+        font-family: "Roboto", sans-serif;
+    }
+
+    .botao{
+    position: absolute;
+    text-decoration: none;
+    padding: 15px 20px;
+    color: white;
+    background-color: #ad9966;
+    font-size: 15px;
+    transition: 0.3s;
+    margin-right: 30px;
+    border: solid, 1px;
+    border-color: white;
+    top: 190%;
+    left: 13%;
+    font-family: "Roboto", sans-serif;
+    }
+    
+    .galeria{
+   width: 40%px;
+        text-align: center;
+    }
+
+    #g1{
+        display: block;
+        position: absolute;
+        margin-top: 5px;
+        margin-left: 400px;
+        overflow: hidden;
+    }
+
+    #g1:hover img {
+        filter: brightness(50%);
+        transform: scale(1.3);
+        
+    }
+    #g1 img{
+        transition: transform 0.4s ease;
+    }
+    
+    #g2{
+        display: block;
+        position: absolute;
+        margin-top: 350px;
+        margin-left: 980px;
+        overflow: hidden;
+    }
+    #g2:hover img {
+        filter: brightness(50%);
+       transform: scale(1.3);
+       
+    }
+    #g2 img{
+        transition: transform 0.4s ease;
+    }
+
+
+
+    #g3{
+        display: block;
+        position: absolute;
+         margin-left: 505px;
+         margin-top: 820px;
+         overflow: hidden;
+
+    }
+
+    #g3:hover img {
+        filter: brightness(50%);
+        transform: scale(1.3);
+        
+    }
+
+    #g3 img{
+        transition: transform 0.4s ease;
+    }
+
+    #g4{
+        display:block;
+        position: absolute;
+        margin-top: 925px;
+        margin-left: 980px;
+        overflow: hidden;
+    }
+
+    #g4:hover img {
+        filter: brightness(50%);
+        transform: scale(1.3);
+        
+    }
+
+    #g4 img{
+        transition: transform 0.4s ease;
+    }
+
+        .book{
+     width: 700px;
+     position: absolute;
+     top: 3600px;
+     right: 5px;
+     padding-top: 60px;
+     text-align: center;
+     font-family: "Playfair Display", serif;
+     font-size: 48px;
+     text-align: left;
+     ;
+
+    }
+
+    .textobook {
+        font-size: 16px;
+        color: #777777;
+        font-family: "Roboto", sans-serif;
+    }
+
+    .form{
+        display: block;
+    position: absolute;
+    margin-top: 1600px;
+    margin-left: 400PX;
+    width: 30%;
+    background-color: #faf5f0;
+    padding-top: 120px;
+    padding-bottom: 220px;
+    padding-left: 50px;
+    padding-right: 50px;
+    }
+
+   #nome{
+    height: 22px;
+    width: 511px;
+ }
+
+   #data{
+    
+    padding: 12px, 8px;
+    height: 22px;
+    width: 228px;
+
+ }
+
+   #tempo{
+    padding: 12px, 8px;
+    height: 22px;
+    width: 228px;
+ }
+
+   #opcoes1{
+    
+    padding: 12px, 8px;
+    height: 22px;
+    width: 228px;
+ }
+
+   #opcoes2{
+    padding: 12px, 8px;
+    height: px;
+    width: px;
+ }
+
+   #budget{
+    padding: 12px, 8px;
+    height: 22px;
+    width: 228px;
+ }
+
+ #contato{
+    padding: 12px, 8px;
+    height: 22px;
+    width: 511px;
+ }
+
+ #email{
+    padding: 12px, 8px;
+    height: 22px;
+    width: 511px;
+ }
+
+ #telefone{
+    padding: 12px, 8px;
+    height: 22px;
+    width: 511px;
+ }
+
+ #mensagem{
+    padding: 12px, 8px;
+    height: 22px;
+    width: 511px;
+ }
+ 
+
+ .form1{
+ display: inline-block;
+
+ }
+
+ .form2{
+ display: inline-block;
+ }
+
+ #botaof{
+position: absolute;
+margin-left: 900px;
+margin-top: 40px;
+text-decoration: none;
+padding: 15px 20px;
+color: white;
+background-color: #000000;
+font-size: 17px;
+transition: 0.3s;
+margin-right: 30px;
+border: solid, 1px;
+border-color: white;
+left: -75%;
+cursor: pointer;}
+
+.botaof:hover {
+background-color: white;
+color: #ad9966;
+border-color: #ad9966;
+border-width: 2px;
+ }
+
+ #chef3{
+    display: block;
+    position: absolute;
+    margin-top: 2200px;
+    margin-left: 1000px;
+   }
+
+.chefq3{
+ width: 700px;
+ position: absolute;
+ margin-top: 2200px;
+ margin-left: 400px;
+ padding-top: 60px;
+ text-align: center;
+ font-family: "Playfair Display", serif;
+ font-size: 48px;
+ text-align: left;
+}
+
+.textochef3 {
+    font-size: 16px;
+    color: #777777;
+    font-family: "Roboto", sans-serif;
+}
+
+.quadrop1 {
+    
+    background-image: url('callaction-bg.jpg'); 
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    width: 1100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    margin-top: 350px;
+    margin-left: 50px;
+}
+
+.quadro1 {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 40px 60px;
+    text-align: center;
+    max-width: 500px;
+}
+
+.quadro1 h3 {
+    margin: 0;
+    font-style: italic;
+    font-size: 24px;
+}
+
+.quadro1 hr {
+    width: 50px;
+    border: 0;
+    border-top: 1px solid #000;
+    margin: 15px auto;
+}
+
+.quadro1 p {
+    margin: 0;
+    font-size: 16px;
+    color: #333;
+}
+
+.fine{
+     width: 700px;
+     position: absolute;
+     top: 1350px;
+     margin-left: 700px;
+     padding-top: 60px;
+     text-align: center;
+     font-family: "Playfair Display", serif;
+     font-size: 48px;
+     text-align: left;
+    color: #000000;
+     
+
+    }
+
+    .textofine {
+        font-size: 16px;
+        color: #777777;
+        font-family: "Roboto", sans-serif;}
+
+
+.footer {
+    
+    position: absolute;
+    margin-top: 1500px;
+    width: 214%;
+    height: 240px;
+  margin-left: 0;
+  background-color: #020a24;
+  color: #ccc;
+  padding: 80px 60px;
+}
+
+.container5 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.col {
+    font-family: "Roboto", sans-serif;
+  width: 180px;
+  margin-bottom: 20px;
+}
+
+.col h3 {
+  color: #fff;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.col ul li {
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.newsletter input {
+  padding: 8px;
+  border: none;
+  width: 70%;
+}
+
+.newsletter button {
+  padding: 8px 12px;
+  background-color: #c9a34e;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.bottom {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 12px;
+  border-top: 1px solid #333;
+  padding-top: 15px;
+}
